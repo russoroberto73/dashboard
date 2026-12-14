@@ -76,7 +76,7 @@
               </td>
             </tr>
           </table>
-        </div>        
+        </div>   
         <Rtable :items="Items" :pinia="Pinia.CalendarioTurni()" />
       </div>
       <div v-else-if="state === 1" class="text-center">
